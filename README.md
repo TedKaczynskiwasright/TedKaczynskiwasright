@@ -2,22 +2,31 @@
 
 # Hi there 👋
 
+### Featured project: Lively Free Archive
 
-<img src="https://memes.co.in" width="400" alt="Clown Pepe GIF" />
+<p>Browse the source or download a copy of my Lively Wallpaper project.</p>
 
-<br/><br/>
+<p>
+  <a href="https://github.com/TedKaczynskiwasright/Lively-Free-Archive/releases">
+    <img
+      src="https://img.shields.io/github/downloads/TedKaczynskiwasright/Lively-Free-Archive/total?style=for-the-badge&amp;label=downloads&amp;logo=github"
+      alt="Total GitHub release downloads"
+    />
+  </a>
+  <a href="https://github.com/TedKaczynskiwasright/Lively-Free-Archive">
+    <img
+      src="https://img.shields.io/github/stars/TedKaczynskiwasright/Lively-Free-Archive?style=for-the-badge&amp;logo=github"
+      alt="GitHub stars"
+    />
+  </a>
+</p>
 
-
-<a href="https://discord.com">
-  <img src="https://shields.io" alt="Discord" />
-</a>
-
-<a href="https://github.com">
-  <img src="https://shields.io" alt="GitHub Downloads" />
-</a>
-
-<br/><br/>
-
-<img src="https://vercel.app" alt="GitHub Stats" />
+<p>
+  <a href="https://github.com/TedKaczynskiwasright/Lively-Free-Archive/releases"><strong>Download releases</strong></a>
+  ·
+  <a href="https://github.com/TedKaczynskiwasright/Lively-Free-Archive/archive/refs/heads/master.zip">Download source ZIP</a>
+  ·
+  <a href="https://github.com/TedKaczynskiwasright/Lively-Free-Archive">View source</a>
+</p>
 
 </div>
