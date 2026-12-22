@@ -7,13 +7,18 @@
 
 <br/><br/>
 
-[![Discord](https://shields.io)](https://discord.com)
 
-[![GitHub Downloads](https://shields.io)](https://github.com)
+<a href="https://discord.com">
+  <img src="https://shields.io" alt="Discord" />
+</a>
 
-<br/>
 
+<a href="https://github.com">
+  <img src="https://shields.io" alt="GitHub Downloads" />
+</a>
 
-![GitHub Stats](https://ghstats.dev)
+<br/><br/>
+
+<img src="https://vercel.app" alt="GitHub Stats" />
 
 </div>
