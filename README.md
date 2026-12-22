@@ -12,7 +12,6 @@
   <img src="https://shields.io" alt="Discord" />
 </a>
 
-
 <a href="https://github.com">
   <img src="https://shields.io" alt="GitHub Downloads" />
 </a>
